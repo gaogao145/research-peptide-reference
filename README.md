@@ -1,0 +1,64 @@
+---
+license: cc-by-4.0
+language:
+- en
+pretty_name: Research Peptide Physicochemical Reference
+tags:
+- chemistry
+- peptides
+- biochemistry
+- reference-data
+size_categories:
+- n<1K
+configs:
+- config_name: default
+  data_files: research_peptides.csv
+---
+
+# Research Peptide Physicochemical Reference
+
+A small, clean reference table of **61 synthetic peptides and related research compounds**, with CAS number, molecular formula, molecular weight and a one-line description of what each compound is studied for in the laboratory.
+
+Useful for lab calculators (molarity, reconstitution, dilution), teaching, cheminformatics exercises and quick look-ups.
+
+## Files
+
+| File | Format |
+|---|---|
+| `research_peptides.csv` | CSV, one row per compound |
+| `research_peptides.json` | Same data as JSON |
+
+## Columns
+
+| Column | Description |
+|---|---|
+| `name` | Common research name |
+| `cas_number` | CAS Registry Number (blank where no CAS number is assigned, e.g. some short bioregulator peptides) |
+| `molecular_formula` | Hill-notation molecular formula |
+| `molecular_weight_g_mol` | Average molecular weight in g/mol |
+| `category` | Broad research area |
+| `research_summary` | One-sentence description of the compound's laboratory research context |
+| `reference_page` | Longer reference article for the compound |
+| `reconstitution_calculator` | Free unit-conversion calculator for that compound, where available |
+
+## Quality checks
+
+- Every molecular weight was re-calculated from its molecular formula using standard atomic weights; all 61 agree within 1%.
+- Every CAS number passes the CAS check-digit test.
+- Blends, recombinant proteins, cosmetic complexes and multi-ingredient mixtures were **excluded**, because they have no single defined formula.
+
+Please open an issue if you spot an error.
+
+## Intended use
+
+Reference data for laboratory and educational purposes only. Nothing here is medical advice, dosing guidance or a statement that any compound is safe or effective for human or veterinary use.
+
+## License and citation
+
+CC BY 4.0. Please credit:
+
+> OmicPeptide Research Center, *Research Peptide Physicochemical Reference* (2026). https://omicpeptide.com/research/encyclopedia/
+
+## Disclosure
+
+This dataset is maintained by OmicPeptide (https://omicpeptide.com), an online supplier of research-use-only peptides. The dataset contains no prices or product listings.
