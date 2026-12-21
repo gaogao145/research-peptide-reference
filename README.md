@@ -19,7 +19,7 @@ configs:
 
 A small, clean reference table of **61 synthetic peptides and related research compounds**, with CAS number, molecular formula, molecular weight and a one-line description of what each compound is studied for in the laboratory.
 
-Useful for lab calculators (molarity, reconstitution, dilution), teaching, cheminformatics exercises and quick look-ups.
+Useful for molecular-weight and molarity look-ups, teaching, cheminformatics exercises and quick look-ups.
 
 ## Files
 
@@ -39,7 +39,11 @@ Useful for lab calculators (molarity, reconstitution, dilution), teaching, chemi
 | `category` | Broad research area |
 | `research_summary` | One-sentence description of the compound's laboratory research context |
 | `reference_page` | Longer reference article for the compound |
-| `reconstitution_calculator` | Free unit-conversion calculator for that compound, where available |
+
+## Version history
+
+- v1.1 (2026-12-21): removed the per-compound calculator link column; data values unchanged.
+- v1.0 (2026-12-17): initial release.
 
 ## Quality checks
 
