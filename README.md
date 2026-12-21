@@ -33,7 +33,7 @@ Useful for molecular-weight and molarity look-ups, teaching, cheminformatics exe
 | Column | Description |
 |---|---|
 | `name` | Common research name |
-| `cas_number` | CAS Registry Number (blank where no CAS number is assigned, e.g. some short bioregulator peptides) |
+| `cas_number` | CAS Registry Number (blank where no CAS number is assigned or none could be verified, e.g. some short bioregulator peptides) |
 | `molecular_formula` | Hill-notation molecular formula |
 | `molecular_weight_g_mol` | Average molecular weight in g/mol |
 | `category` | Broad research area |
@@ -42,6 +42,7 @@ Useful for molecular-weight and molarity look-ups, teaching, cheminformatics exe
 
 ## Version history
 
+- v1.2 (2026-12-21): corrected GHK-Cu and AHK-Cu (copper complex, minus 2 H), IGF-1 LR3 (CAS 143045-27-6; disulfide-bonded MW) and IGF-1 DES (disulfide-bonded MW); Gonadorelin and Triptorelin now list the free-peptide CAS matching the free-peptide formula; MGF CAS removed (no verifiable registry record).
 - v1.1 (2026-12-21): removed the per-compound calculator link column; data values unchanged.
 - v1.0 (2026-12-17): initial release.
 
