@@ -17,9 +17,25 @@ configs:
 
 # Research Peptide Physicochemical Reference
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25322618.svg)](https://doi.org/10.5281/zenodo.25322618) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/) [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-dataset-yellow)](https://huggingface.co/datasets/OmicPeptide/research-peptide-reference) [![Kaggle](https://img.shields.io/badge/Kaggle-dataset-20BEFF)](https://www.kaggle.com/datasets/omicpeptide/research-peptide-reference)
+
 A small, clean reference table of **61 synthetic peptides and related research compounds**, with CAS number, molecular formula, molecular weight and a one-line description of what each compound is studied for in the laboratory.
 
 Useful for molecular-weight and molarity look-ups, teaching, cheminformatics exercises and quick look-ups.
+
+## Quick start
+
+```python
+import pandas as pd
+
+url = "https://raw.githubusercontent.com/gaogao145/research-peptide-reference/main/research_peptides.csv"
+df = pd.read_csv(url)
+print(df[["name", "molecular_formula", "molecular_weight_g_mol"]].head())
+```
+
+## How to cite
+
+Please cite the concept DOI, which always resolves to the latest version: [10.5281/zenodo.25322618](https://doi.org/10.5281/zenodo.25322618). GitHub's "Cite this repository" button uses `CITATION.cff`.
 
 ## Files
 
