@@ -21,6 +21,8 @@ configs:
 
 A small, clean reference table of **61 synthetic peptides and related research compounds**, with CAS number, molecular formula, molecular weight and a one-line description of what each compound is studied for in the laboratory.
 
+Official dataset page (citation, corrections log and full table): https://omicpeptide.com/research/dataset/
+
 Useful for molecular-weight and molarity look-ups, teaching, cheminformatics exercises and quick look-ups.
 
 ## Quick start
