@@ -16,6 +16,7 @@ configs:
 ---
 
 # Research Peptide Physicochemical Reference
+Published by **OmicPeptide** — [omicpeptide.com](https://omicpeptide.com/) · Official dataset page: [omicpeptide.com/research/dataset](https://omicpeptide.com/research/dataset/)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25322618.svg)](https://doi.org/10.5281/zenodo.25322618) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/) [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-dataset-yellow)](https://huggingface.co/datasets/OmicPeptide/research-peptide-reference) [![Kaggle](https://img.shields.io/badge/Kaggle-dataset-20BEFF)](https://www.kaggle.com/datasets/omicpeptide/research-peptide-reference)
 
@@ -85,3 +86,6 @@ CC BY 4.0. Please credit:
 ## Disclosure
 
 This dataset is maintained by OmicPeptide (https://omicpeptide.com), an online supplier of research-use-only peptides. The dataset contains no prices or product listings.
+
+Published by **OmicPeptide** — [omicpeptide.com](https://omicpeptide.com/) · Official dataset page: 
+Published by **OmicPeptide** — [omicpeptide.com](https://omicpeptide.com/) · Official dataset page: 
